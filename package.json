@@ -1,0 +1,34 @@
+{
+  "name": "highstakes",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev-with-chunk-sync.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "@mendable/firecrawl-js": "^4.15.2",
+    "@supabase/supabase-js": "^2.98.0",
+    "assemblyai": "^4.26.0",
+    "mammoth": "^1.11.0",
+    "next": "15.5.12",
+    "pdf-parse": "^2.4.5",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.13.9",
+    "@types/pdf-parse": "^1.1.5",
+    "@types/react": "19.0.10",
+    "@types/react-dom": "19.0.4",
+    "eslint": "9.21.0",
+    "eslint-config-next": "15.5.12",
+    "typescript": "5.8.2",
+    "vitest": "3.0.8"
+  }
+}
